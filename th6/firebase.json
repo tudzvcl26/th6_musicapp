@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"th6-music-app","appId":"1:34567701726:android:15f3f447975ff80f066e4f","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"th6-music-app","configurations":{"android":"1:34567701726:android:15f3f447975ff80f066e4f","web":"1:34567701726:web:6a625ca3ca626e25066e4f"}}}}}}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34567701726",
+    "project_id": "th6-music-app",
+    "storage_bucket": "th6-music-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34567701726:android:15f3f447975ff80f066e4f",
+        "android_client_info": {
+          "package_name": "com.example.th6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc3OTvh0BzRaUPDprl_ZC2q9i4FJ3uEGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
